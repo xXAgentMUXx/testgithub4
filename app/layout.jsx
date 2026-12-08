@@ -8,7 +8,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="fr">
       <body style={{ fontFamily: 'Georgia, serif', margin: 0 }}>{children}
-</body>
+
+        <script src="/testgithub4/beup-form-connector.js" defer data-beup-endpoint="https://shamanistic-keely-mincingly.ngrok-free.dev/api/public/site-integrations/beup_pub_TOmLy7K9Zpk-t1SGjzGU9ElIjTmVlQXG/submit" />
+      </body>
     </html>
   );
 }
